@@ -21,6 +21,7 @@ spring:
       value-serializer: org.apache.kafka.common.serialization.StringSerializer
 
 shortest-url:
+  cache-enabled: ${CACHE_ENABLED:true}
   cache-ttl-seconds: ${CACHE_TTL:60}
   count-range: ${COUNT_RANGE:10000}
   visit-count-topic: ${VISIT_COUNT_TOPIC:increaseVisitCountByKey}
@@ -30,3 +31,7 @@ management:
     web:
       exposure:
         include: health,prometheus
+
+app:
+  cache:
+    enabled: ${CACHE_ENABLED:true}

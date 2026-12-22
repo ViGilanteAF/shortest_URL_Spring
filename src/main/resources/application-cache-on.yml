@@ -1,0 +1,6 @@
+app:
+  cache:
+    enabled: true
+
+shortest-url:
+  cache-enabled: true
