@@ -3,6 +3,12 @@ import { check } from 'k6';
 
 const BASE_URL = __ENV.BASE_URL || 'http://localhost:8080';
 const SHORT_KEY = __ENV.SHORT_KEY;
+const RATE = Number(__ENV.RATE || 100)
+const DURATION = __ENV.DURATION || '60s'
+
+if(!SHORT_KEY) {
+  throw new Error('SHORT_KEY is required')
+}
 
 export const options = {
   scenarios: {
