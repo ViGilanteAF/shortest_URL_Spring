@@ -14,9 +14,9 @@ export const options = {
   scenarios: {
     redirect_test: {
       executor: 'constant-arrival-rate', // 일정한 요청 발생률 유지
-      rate: 100, //초당 100회
+      rate: RATE, //초당 100회
       timeUnit: '1s',
-      duration: '60s', //60초동안 테스트
+      duration: DURATION, //60초동안 테스트
       preAllocatedVUs: 50, //초기 50명
       maxVUs: 200, //최대 200명
     },
