@@ -1,6 +1,0 @@
-app:
-  cache:
-    enabled: false
-
-shortest-url:
-  cache-enabled: false

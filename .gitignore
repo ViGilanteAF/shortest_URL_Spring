@@ -1,0 +1,13 @@
+#macOS
+.DS_Store
+
+#IDEA
+.idea/
+*.iml
+
+#Environment
+.env
+.env.local
+
+#Logs
+*.log
